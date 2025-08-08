@@ -3,18 +3,33 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>Apple Varieties Portfolio</title>
+  <title>Product Page</title>
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
 
-  <div class="product__photo">
-    <div class="photo-container">
-      <div class="photo-main">
-        <img src="https://source.unsplash.com/400x400/?red-apple" alt="Red Apple">
+  <div class="product"> <!-- Added for Cypress test -->
+
+    <div class="product__photo">
+      <div class="photo-container">
+        <div class="photo-main">
+          <img src="https://source.unsplash.com/300x300/?apple" alt="apple"/>
+        </div>
+      </div>
+    </div>
+
+    <div class="product__details">
+      <div class="title">
+        <h1>Apple</h1>
+        <span>Code: 123456</span>
       </div>
 
-      <div class="photo-album">
+      <div class="price">
+        ₹ <span>99</span>
+      </div>
+
+      <div class="variant"> <!-- Cypress expects this -->
+        <h2>VARIETIES</h2>
         <ul>
           <li><img src="https://source.unsplash.com/100x100/?green-apple" alt="Green Apple" /></li>
           <li><img src="https://source.unsplash.com/100x100/?yellow-apple" alt="Yellow Apple" /></li>
@@ -22,40 +37,20 @@
           <li><img src="https://source.unsplash.com/100x100/?red-apple" alt="Red Apple" /></li>
         </ul>
       </div>
-    </div>
-  </div>
 
-  <div class="product__details">
-    <div class="price">
-      <h1>Red Apple</h1>
-      <span>$7.93</span>
-    </div>
-
-    <div class="variant">
-      <h2>VARIETIES</h2>
-      <div class="colors">
-        <div class="color green">Green</div>
-        <div class="color yellow">Yellow</div>
-        <div class="color orange">Orange</div>
-        <div class="color red">Red</div>
+      <div class="description">
+        <h3>DESCRIPTION</h3>
+        <p>
+          A fresh apple full of vitamins and minerals, perfect for a healthy snack.
+        </p>
       </div>
+
+      <button class="buy--btn">ADD TO CART</button>
     </div>
 
-    <div class="description">
-      <h2>BENEFITS</h2>
-      <ul>
-        <li>Boosts immunity</li>
-        <li>Rich in fiber and vitamins</li>
-        <li>Improves heart health</li>
-        <li>Natural detoxifier</li>
-      </ul>
-    </div>
-
-    <div class="cart">
-      <button>ADD TO CART</button>
-    </div>
   </div>
 
 </body>
 </html>
+
 
